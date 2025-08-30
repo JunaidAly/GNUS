@@ -1,6 +1,5 @@
 import React, { useId } from "react";
 
-
 export default function GnusLogo({ size = 32 }) {
 const gid = useId();
 return (
@@ -20,11 +19,29 @@ role="img"
 <stop offset="100%" stopColor="#A66CFF" />
 </linearGradient>
 </defs>
-<rect x="2" y="2" width="60" height="60" rx="14" fill={`url(#${gid})`} opacity="0.25" />
-<circle cx="32" cy="32" r="16" stroke="#FFFFFF" strokeWidth="2" opacity="0.9" />
-<path d="M20 36c6-10 18-10 24 0" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" />
-<circle cx="26" cy="28" r="2" fill="#FFFFFF" />
-<circle cx="38" cy="28" r="2" fill="#FFFFFF" />
+{/* Head silhouette */}
+<path
+d="M32 8c-8 0-16 6-16 16 0 8 6 16 16 16s16-8 16-16c0-10-8-16-16-16z"
+fill={`url(#${gid})`}
+/>
+{/* Brain network structure */}
+<g stroke="#000" strokeWidth="1" opacity="0.8">
+{/* Main network lines */}
+<path d="M24 20l4-2 4 2 4-2 4 2" />
+<path d="M24 24l4-2 4 2 4-2 4 2" />
+<path d="M24 28l4-2 4 2 4-2 4 2" />
+<path d="M24 32l4-2 4 2 4-2 4 2" />
+{/* Vertical connections */}
+<path d="M28 18v8" />
+<path d="M36 18v8" />
+{/* Network nodes */}
+<circle cx="28" cy="18" r="1.5" fill="#000" />
+<circle cx="36" cy="18" r="1.5" fill="#000" />
+<circle cx="28" cy="26" r="1.5" fill="#000" />
+<circle cx="36" cy="26" r="1.5" fill="#000" />
+<circle cx="28" cy="34" r="1.5" fill="#000" />
+<circle cx="36" cy="34" r="1.5" fill="#000" />
+</g>
 </svg>
 );
 }

@@ -14,7 +14,7 @@ const stats = [
 ];
 return (
 <section id="performance" className="max-w-7xl mx-auto px-4 py-16">
-<h2 className="text-3xl font-semibold">Network Performance</h2>
+<h2 className="text-3xl font-semibold text-white">Network Performance</h2>
 <div className="mt-2 h-1.5 w-24 rounded" style={texturedUnderlineStyle(ACCENTS.business.color)} />
 <p className="text-white/80 mt-2">The GNUS network is ever growing.</p>
 <div

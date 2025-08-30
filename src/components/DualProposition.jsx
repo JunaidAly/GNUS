@@ -49,6 +49,13 @@ return (
 <rect x="17" y="3" width="4" height="17" rx="1" />
 </svg>
 );
+case "dollar":
+return (
+<svg {...common}>
+<path d="M12 1v22" />
+<path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+</svg>
+);
 default:
 return null;
 }
@@ -67,7 +74,7 @@ return (
 <Icon type="bolt" color={businessAccent} size={16} />
 <span className="text-sm font-medium" style={{ color: businessAccent }}>For Businesses</span>
 </div>
-<h3 className="text-2xl font-semibold mb-4">Affordable AI Compute On-Demand</h3>
+<h3 className="text-2xl font-semibold mb-4 text-white">Affordable AI Compute On-Demand</h3>
 <p className="text-white/80 mb-6">
 Access distributed GPU power for AI workloads at a fraction of traditional cloud costs. 
 Scale instantly, pay only for what you use.
@@ -99,14 +106,14 @@ Get Started <span aria-hidden="true">→</span>
 <Icon type="plug" color={developerAccent} size={16} />
 <span className="text-sm font-medium" style={{ color: developerAccent }}>For Developers</span>
 </div>
-<h3 className="text-2xl font-semibold mb-4">Monetize Your Users' Idle Resources</h3>
+<h3 className="text-2xl font-semibold mb-4 text-white">Monetize Your Users' Idle Resources</h3>
 <p className="text-white/80 mb-6">
 Integrate our SDK and earn revenue from your users' unused computing power. 
 Simple integration, transparent earnings.
 </p>
 <div className="space-y-3 mb-6">
 <div className="flex items-start gap-3">
-<Icon type="chart" color={developerAccent} size={20} />
+<Icon type="dollar" color={developerAccent} size={20} />
 <div>
 <div className="font-medium">New Revenue Stream</div>
 <div className="text-sm text-white/60">Earn from every active user</div>

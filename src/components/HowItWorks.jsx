@@ -27,13 +27,13 @@ const Check = ({ color = "#fff", size = 16 }) => (
 return (
 <section className="relative" id="how">
 <div className="max-w-7xl mx-auto px-4 py-16">
-<h2 className="text-3xl font-semibold">Simple. Secure. Scalable</h2>
+<h2 className="text-3xl font-semibold text-white">How It Works</h2>
 <div className="mt-2 h-1.5 w-24 rounded" style={texturedUnderlineStyle(ACCENTS.business.color)} />
 <p className="text-white/80 mt-2">Get started in minutes with our streamlined processes.</p>
 <div className="mt-8 grid md:grid-cols-4 gap-6">
 {steps.map((s, i) => (
 <div key={i} className="rounded-2xl p-6 border border-white/10 bg-white/[0.02]">
-<div className="w-10 h-10 rounded-full flex items-center justify-center mb-3 text-black font-bold" style={{ background: ACCENTS.crypto.color }}>
+<div className="w-10 h-10 rounded-full flex items-center justify-center mb-3 text-white font-bold" style={{ background: ACCENTS.crypto.color }}>
 {i + 1}
 </div>
 <h4 className="font-medium">{s.title}</h4>

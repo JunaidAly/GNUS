@@ -10,12 +10,18 @@ return (
 className="h-14 flex items-center justify-center rounded-xl border border-white/10 bg-white/[0.02] px-4 relative overflow-hidden"
 style={{
 backgroundImage: `
-radial-gradient(1px 1px at 25% 30%, rgba(255,255,255,0.08) 0, transparent 1.5px),
-radial-gradient(1px 1px at 70% 65%, rgba(0,0,0,0.06) 0, transparent 1.5px),
-repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0, rgba(255,255,255,0.04) 1px, transparent 1px, transparent 3px)
+radial-gradient(1px 1px at 10% 15%, rgba(24,174,240,0.50) 0, transparent 1.6px),
+radial-gradient(1px 1px at 18% 22%, rgba(24,174,240,0.45) 0, transparent 1.6px),
+radial-gradient(1px 1px at 28% 35%, rgba(54,237,181,0.45) 0, transparent 1.6px),
+radial-gradient(1px 1px at 35% 12%, rgba(24,174,240,0.40) 0, transparent 1.6px),
+radial-gradient(1px 1px at 45% 30%, rgba(54,237,181,0.40) 0, transparent 1.6px),
+radial-gradient(1px 1px at 60% 22%, rgba(24,174,240,0.42) 0, transparent 1.6px),
+radial-gradient(1px 1px at 68% 65%, rgba(54,237,181,0.50) 0, transparent 1.6px),
+radial-gradient(1px 1px at 76% 40%, rgba(24,174,240,0.44) 0, transparent 1.6px),
+radial-gradient(1px 1px at 86% 46%, rgba(54,237,181,0.46) 0, transparent 1.6px),
+radial-gradient(1px 1px at 90% 75%, rgba(24,174,240,0.38) 0, transparent 1.6px)
 `,
-boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.06)",
-filter: "saturate(88%) brightness(98%)",
+filter: "saturate(92%) brightness(98%)",
 }}
 >
 <div className="opacity-95" style={{ color: violet }}>{children}</div>
@@ -56,7 +62,7 @@ const Graffiti = () => (
 export default function ClientsPartners() {
 return (
 <section id="clients" className="max-w-7xl mx-auto px-4 py-16">
-<h2 className="text-3xl font-semibold">Clients and Partners</h2>
+<h2 className="text-3xl font-semibold text-white">Clients and Partners</h2>
 <div className="mt-2 h-1.5 w-24 rounded" style={texturedUnderlineStyle(ACCENTS.business.color)} />
 <p className="text-white/80 mt-2">Trusted by 200+ companies worldwide.</p>
 <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 items-center">

@@ -8,8 +8,8 @@ return (
 <div className="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-6 text-sm">
 <div>
 <div className="flex items-center gap-2">
-<GnusLogo size={28} />
-<span className="font-semibold">GNUS</span>
+<GnusLogo size={50} />
+<span className="font-semibold mb-3 text-white leading-none">GNUS.AI</span>
 </div>
 <p className="text-white/70 mt-2">Decentralized GPU network for affordable AI compute.</p>
 </div>

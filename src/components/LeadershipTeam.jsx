@@ -36,7 +36,7 @@ const getInitials = (name) => name.split(" ").filter(Boolean).map((w) => w[0]).s
 return (
 <section id="team" className="max-w-7xl mx-auto px-4 py-16">
 <div className="flex items-center justify-between">
-<h2 className="text-3xl font-semibold">Leadership Team</h2>
+<h2 className="text-3xl font-semibold text-white">Leadership Team</h2>
 </div>
 <div className="mt-2 h-1.5 w-24 rounded" style={texturedUnderlineStyle(ACCENTS.business.color)} />
 <p className="text-white/80 mt-6 max-w-3xl">

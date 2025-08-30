@@ -12,7 +12,7 @@ return (
 <section id="cta" className="relative overflow-hidden">
 <div className="max-w-7xl mx-auto px-4 py-16 relative">
 <div className="text-center">
-<h2 className="text-3xl font-semibold">Ready to reap the benefits of GNUS?</h2>
+<h2 className="text-3xl font-semibold text-white">Ready to reap the benefits of GNUS?</h2>
 <p className="text-white/80 mt-2 max-w-2xl mx-auto">
 Whether you need low-cost GPU compute or want to monetize your network, we're here to help you get started.
 </p>

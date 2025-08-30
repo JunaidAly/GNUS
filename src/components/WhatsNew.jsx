@@ -8,7 +8,7 @@ export default function WhatsNew({ accent = ACCENTS.business }) {
 return (
 <section id="news" className="max-w-7xl mx-auto px-4 py-16">
 <div className="flex items-center justify-between">
-<h2 className="text-3xl font-semibold">What’s New</h2>
+<h2 className="text-3xl font-semibold text-white">What's New</h2>
 </div>
 <div className="mt-2 h-1.5 w-24 rounded" style={texturedUnderlineStyle(ACCENTS.business.color)} />
 <p className="text-white/80 mt-2">Find out about the latest GNUS developments.</p>
@@ -45,7 +45,7 @@ Go To Blog <span aria-hidden="true">→</span>
 </div>
 </div>
 <div>
-<h3 className="text-xl font-semibold">Inside GNUS: Turning idle devices into a global AI engine</h3>
+<h3 className="text-xl font-semibold text-white">Inside GNUS: Turning idle devices into a global AI engine</h3>
 <p className="text-white/80 mt-3 text-sm md:text-base max-w-prose">
 A quick overview of how our decentralized GPU network lowers compute costs and rewards developers — with a walkthrough of workload distribution, on-chain validation, and token incentives.
 </p>

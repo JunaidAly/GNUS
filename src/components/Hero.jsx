@@ -10,7 +10,7 @@ return (
 <span className="w-2.5 h-2.5 rounded-full" style={{ background: ACCENTS.crypto.color }} />
 <span className="text-xs text-white/70">Decentralized GPU network</span>
 </div>
-<h1 className="text-4xl md:text-6xl font-semibold leading-tight max-w-3xl">
+<h1 className="text-4xl md:text-6xl font-semibold leading-tight max-w-3xl text-white">
 Turning smart devices into a global AI engine.
 </h1>
 <p className="text-white/80 mt-5 max-w-2xl text-lg">
